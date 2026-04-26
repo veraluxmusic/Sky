@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 392832c1ab7ecde47a98dd9d88e5917f, type: 3}
+  m_Name: DefaultSkyTerrain
+  m_EditorClassIdentifier: Sky.MapGeneration::Sky.MapGeneration.SkyTerrainGeneratorProfile
+  seed: 12345
+  width: 1024
+  height: 1024
+  baseElevation: 8
+  maxElevation: 36
+  mountainLevel: 26
+  seaLevelPercentile: 0.34
+  seaLevelHistogramBinCount: 2048
+  continentalScale: 0.0022
+  hillsScale: 0.0075
+  detailScale: 0.018
+  ridgeScale: 0.0038
+  warpScale: 0.0022
+  warpAmplitude: 24
+  forestScale: 0.018
+  forestThreshold: 0.62
+  edgeFalloffStart: 0.03
+  edgeFalloffEnd: 0.18
+  heightPower: 1.15
+  heightContrast: 1.35
+  heightBias: -0.04
+  heightSmoothingPassCount: 2
+  heightSmoothingStrength: 0.38
+  fullSlopeRiseOverRun: 4
+  maxBuildableSlope01: 0.52
+  mountainSlopeThreshold01: 0.78

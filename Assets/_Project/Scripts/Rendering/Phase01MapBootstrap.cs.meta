@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: ded58033e66832245a975e075a8f742f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - mapRenderer: {instanceID: 0}
+  - generatorProfile: {fileID: 11400000, guid: 820c81f93daf41846a588d75fa8bd2fe, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

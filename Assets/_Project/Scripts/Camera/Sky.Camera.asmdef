@@ -1,0 +1,17 @@
+{
+    "name": "Sky.Camera",
+    "rootNamespace": "Sky.Camera",
+    "references": [
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:fca8b6c1d9f1bd84cbc6d70b67a9245a"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

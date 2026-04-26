@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="Sky.MapGeneration.csproj" />
+  <Project Path="Sky.Camera.csproj" />
+  <Project Path="Sky.Core.csproj" />
+  <Project Path="Sky.Rendering.csproj" />
+</Solution>
